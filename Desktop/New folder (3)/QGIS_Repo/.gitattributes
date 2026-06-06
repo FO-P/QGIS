@@ -1,0 +1,4 @@
+*QGIS[[:space:]]A_I_L filter=lfs diff=lfs merge=lfs -text
+Highways_Ikorodu.dbf filter=lfs diff=lfs merge=lfs -text
+railway_Lagos filter=lfs diff=lfs merge=lfs -text
+railway_Lagos_Island.dbf filter=lfs diff=lfs merge=lfs -text
